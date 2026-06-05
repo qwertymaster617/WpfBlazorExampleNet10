@@ -3,13 +3,21 @@
         - Windows 11 25H2, 2026-05 Security Update.
         - "Microsoft.AspNetCore.Components.WebView.Wpf" Version="10.0.70"
         - Using boostrap 5.3.8
-*@
 
+        Modifications from stock project:
+        1) Added styled <div> in Counter.razor.
+            - 
+*@
+<div style="display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh; ">
 <h1>Counter</h1>
 
 <p>Current count: @currentCount</p>
 
 <button class="btn btn-primary" @onclick="IncrementCount">Click me</button>
+</div>
 
 @code {
     private int currentCount = 0;
